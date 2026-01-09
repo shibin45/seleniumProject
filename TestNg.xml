@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "http://testng.org/testng-1.0.dtd">
+<suite name="All Test suite">
+    <listeners>
+            <listener class-name="com.seleniumAutomation.utils.TestNGListner"/>
+    </listeners>
+    <test verbose="2" thread-count="1" preserve-order="true" name ="First Test case">
+        <parameter name="browser" value="chrome"/>
+        <classes>
+            <class name="seleniumAutomation.TestCase1"/>
+        </classes>
+    </test>
+</suite>
